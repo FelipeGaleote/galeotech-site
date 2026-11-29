@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://organizarbagagem.galeotech.com.br/sitemap.xml
